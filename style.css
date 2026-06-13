@@ -4,26 +4,32 @@
     box-sizing: border-box;
 }
 
-body{
+.container{
     width: 50vw;
-    height: 80vw;
     margin: 10vh 25vw;
-}
-
-.container {
-    width: 100%;
-    border: 3px solid black;
-    padding: 8h 8vw;
+    border: 2px solid black;
     text-align: center;
+    padding: 8vh 0;
 }
 
-button{
+.card{
+    width: 40%;
+    margin: auto;
+    border: 2px solid black;
+}
+
+.card img {
     width: 100%;
+    display: block;
+}
+
+.card button{
+    width: 100%;
+    padding: 2vh;
     border: none;
     background: linear-gradient(to right,#e6b800,#00cc00);
     color: white;
-    font-size: 1.2rem;
+    font-size: 1rem;
     font-family: Arial, sans-serif;
     cursor: pointer;
-    border: 3px solid black;
 }
