@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 50vw;
+    height: 80vw;
+    margin: 10vh 25vw;
+}
+
+.container {
+    width: 100%;
+    border: 3px solid black;
+    padding: 8h 8vw;
+    text-align: center;
+}
+
+button{
+    width: 100%;
+    border: none;
+    background: linear-gradient(to right,#e6b800,#00cc00);
+    color: white;
+    font-size: 1.2rem;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    border: 3px solid black;
+}
